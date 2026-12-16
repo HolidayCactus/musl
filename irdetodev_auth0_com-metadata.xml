@@ -1,0 +1,23 @@
+<EntityDescriptor entityID="urn:irdetodev.auth0.com" xmlns="urn:oasis:names:tc:SAML:2.0:metadata">
+  <IDPSSODescriptor protocolSupportEnumeration="urn:oasis:names:tc:SAML:2.0:protocol">
+    <KeyDescriptor use="signing">
+      <KeyInfo xmlns="http://www.w3.org/2000/09/xmldsig#">
+        <X509Data>
+          <X509Certificate>MIIDATCCAemgAwIBAgIJKN4ObYq2Acj7MA0GCSqGSIb3DQEBCwUAMB4xHDAaBgNVBAMTE2lyZGV0b2Rldi5hdXRoMC5jb20wHhcNMTcwNzA3MDgyNDM0WhcNMzEwMzE2MDgyNDM0WjAeMRwwGgYDVQQDExNpcmRldG9kZXYuYXV0aDAuY29tMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA5LNa50ovO+Iy1Ho+bDIH3pdCH4nrjUORMwzkWGqIIlowHwIpbJFLaTGt1W+Q90WiozDZ7RasvbNTbVBb1T0EUwNcMQK6TsXNARnR5EHbWebR/+DT0VijYXWZezA5ccQEr3PO9uoL41VHay7DmVRIg4QXyGbl3ngrhgFPcBLIg/lHsSxfjo7q3lkAA4YqK0i+7DIdyhuz1cZfAdZgy2a9NQFFenvWm3sgmAGJAOSlevoTJbxKqjcIpecvZTsChXARgGMaSEqE5T+A3PRJ6yxjedgI7gfnBDlT3NTb09IheXCWvyYUy33cGsSAT6m2SQjerZFZgF/raE56/aFb+y43DQIDAQABo0IwQDAPBgNVHRMBAf8EBTADAQH/MB0GA1UdDgQWBBTfNnM4L5QIfWSHm6F2oYl6LM7uvDAOBgNVHQ8BAf8EBAMCAoQwDQYJKoZIhvcNAQELBQADggEBABt+wktuFG9EnPKb9lmyJGbBI3hsVKvmIjVNk2U4rPd7YRTJOdBLNNIwHT1wUq+2mNIMCUByU4cf9fHs3DBZQ5CX6f3+hGkbDcuWI6eztYA245IO/ItV2/PgxnEdYEo2fzVJgskL7WqwHaZ7b+qaiLpdOTNDxYvz5Lo0g/fGe/fXCJ75kD3jT0DB81dkD9z7sztfj4wPTDcCw4MzpKmaZAHID/3JSW7ybzjzuoyDMU5FDtCREq3sjAO3+3/iFHf6421uIvGnyaA5+3NnnPlwps8QvShuuOuQazYaPOaui4z5BAWepOkzZbuBYqx4bIjkEVtUsQLhGs4Ix5X2451+i10=</X509Certificate>
+        </X509Data>
+      </KeyInfo>
+    </KeyDescriptor>
+    <SingleLogoutService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect" Location="https://irdetodev.auth0.com/samlp/ko5gyMxuM676WMpL1DkginDZ6LaQ4RC9/logout"/>
+    <SingleLogoutService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST" Location="https://irdetodev.auth0.com/samlp/ko5gyMxuM676WMpL1DkginDZ6LaQ4RC9/logout"/>
+    <NameIDFormat>urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress</NameIDFormat>
+    <NameIDFormat>urn:oasis:names:tc:SAML:2.0:nameid-format:persistent</NameIDFormat>
+    <NameIDFormat>urn:oasis:names:tc:SAML:2.0:nameid-format:transient</NameIDFormat>
+    <SingleSignOnService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect" Location="https://irdetodev.auth0.com/samlp/ko5gyMxuM676WMpL1DkginDZ6LaQ4RC9"/>
+    <SingleSignOnService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST" Location="https://irdetodev.auth0.com/samlp/ko5gyMxuM676WMpL1DkginDZ6LaQ4RC9"/>
+    <Attribute Name="http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:uri" FriendlyName="E-Mail Address" xmlns="urn:oasis:names:tc:SAML:2.0:assertion"/>
+    <Attribute Name="http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:uri" FriendlyName="Given Name" xmlns="urn:oasis:names:tc:SAML:2.0:assertion"/>
+    <Attribute Name="http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:uri" FriendlyName="Name" xmlns="urn:oasis:names:tc:SAML:2.0:assertion"/>
+    <Attribute Name="http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:uri" FriendlyName="Surname" xmlns="urn:oasis:names:tc:SAML:2.0:assertion"/>
+    <Attribute Name="http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier" NameFormat="urn:oasis:names:tc:SAML:2.0:attrname-format:uri" FriendlyName="Name ID" xmlns="urn:oasis:names:tc:SAML:2.0:assertion"/>
+  </IDPSSODescriptor>
+</EntityDescriptor>
